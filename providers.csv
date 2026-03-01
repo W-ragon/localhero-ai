@@ -1,0 +1,6 @@
+provider_id,name,category,skills,latitude,longitude,rating,price_per_hour,available
+1,Ali's Plumbing,plumbing,"leak repair;pipe inspection;sink repair",43.256,76.928,4.6,25,yes
+2,Dana Electric,electrical,"wiring;outlet repair;appliance hookup",43.262,76.945,4.7,30,yes
+3,Mahmut HomeCare,cleaning,"deep cleaning;move-out;kitchen cleaning",43.248,76.912,4.4,18,yes
+4,Muhammad FixIt,plumbing,"pipe replacement;leak repair",43.270,76.930,4.2,22,no
+5,QuickFix Services,plumbing,"sink repair;drain cleaning;emergency repair",43.255,76.935,4.8,28,yes
